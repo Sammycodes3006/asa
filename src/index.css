@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.light-theme {
+  background: #FFF5F7;
+  color: #4A4A4A;
+}
+
+.dark-theme {
+  background: #1E1033;
+  color: #F8FAFC;
+}
+
+:root {
+  --bg-primary: #FFF5F7;
+  --bg-surface: #FFFFFF;
+  --bg-surface-light: #FFF0F3;
+  --text-primary: #4A4A4A;
+  --text-secondary: #6B6B6B;
+  --text-muted: #9CA3AF;
+  --border-color: rgba(255, 105, 180, 0.2);
+  --primary: #FF69B4;
+  --secondary: #FFB6C1;
+  --accent: #FFE066;
+  --green: #98FB98;
+  --dark-pink: #C2185B;
+}
+
+.dark-mode {
+  --bg-primary: #1E1033;
+  --bg-surface: #2D1F47;
+  --bg-surface-light: #3D2A5F;
+  --text-primary: #F8FAFC;
+  --text-secondary: #E2E8F0;
+  --text-muted: #94A3B8;
+  --border-color: rgba(255, 105, 180, 0.3);
+  --primary: #FF69B4;
+  --secondary: #C2185B;
+  --accent: #FFE066;
+  --green: #98FB98;
+  --dark-pink: #FF1493;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 105, 180, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 105, 180, 0.6); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes confetti {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-100px) rotate(720deg); opacity: 0; }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+@keyframes star-burst {
+  0% { transform: scale(0) rotate(0deg); opacity: 0; }
+  50% { transform: scale(1.5) rotate(180deg); opacity: 1; }
+  100% { transform: scale(0) rotate(360deg); opacity: 0; }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.5s ease-out forwards;
+}
+
+.animate-wiggle {
+  animation: wiggle 0.5s ease-in-out infinite;
+}
+
+.animate-star-burst {
+  animation: star-burst 0.6s ease-out forwards;
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.animate-sway {
+  animation: sway 4s ease-in-out infinite;
+}
+
+.gradient-forest-pink {
+  background: linear-gradient(135deg, #FF69B4 0%, #FFB6C1 100%);
+}
+
+.gradient-leaf-sunny {
+  background: linear-gradient(135deg, #FFB6C1 0%, #FFE066 100%);
+}
+
+.gradient-pink-blossom {
+  background: linear-gradient(135deg, #FF69B4 0%, #FFC0CB 100%);
+}
+
+.gradient-green-mint {
+  background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 100%);
+}
+
+.gradient-baby-flower {
+  background: linear-gradient(135deg, #FFB6C1 0%, #FFC0CB 50%, #FFE066 100%);
+}
+
+.gradient-dark-pink-green {
+  background: linear-gradient(135deg, #C2185B 0%, #228B22 100%);
+}
+
+.gradient-pink-forest {
+  background: linear-gradient(135deg, #FF69B4 0%, #228B22 100%);
+}
+
+.text-gradient-forest {
+  background: linear-gradient(135deg, #FF69B4, #FF1493);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-blossom {
+  background: linear-gradient(135deg, #FF69B4, #FFC0CB);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-sunny {
+  background: linear-gradient(135deg, #FFE066, #FF69B4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-pink-green {
+  background: linear-gradient(135deg, #FF69B4, #228B22);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1E293B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
